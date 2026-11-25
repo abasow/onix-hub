@@ -1,14 +1,14 @@
 {
-  "version": 16,
-  "name": "v16",
+  "version": 17,
+  "name": "v17",
   "notes": {
-    "az": "Yeniləmə v16!\n• Türkçe yama indi çox asandır: oyunu seç, yamanı seç, saniyələr içində kiçik yama PKG hazırdır\n• Versiya artıq yama ilə yenilənə bilir (Avtomatik / Manual)\n• Fayl menecerində qısayol hover düymələri və qovluq ölçüsü ikonu\n• NTFS-də silmə daha etibarlıdır\n• Bildirişlər və xəta mesajları artıq səslidir",
-    "tr": "Güncelleme v16!\n• Türkçe yama artık çok kolay: oyunu seç, yamayı seç, saniyeler içinde küçük yama PKG hazır\n• Sürüm artık yama ile güncellenebiliyor (Otomatik / Manuel)\n• Dosya Yöneticisinde kısayol hover düğmeleri ve klasör boyutu simgesi\n• NTFS'te silme daha güvenilir\n• Bildirimler ve hata mesajları artık sesli",
-    "ru": "Обновление v16!\n• Версию теперь можно обновлять патчем (Авто / Вручную)\n• В Файловом менеджере кнопки быстрых действий при наведении и значок размера папки\n• Удаление на NTFS стало надёжнее\n• Уведомления и сообщения об ошибках теперь со звуком",
-    "en": "Update v16!\n• Version can now be updated with a patch (Automatic / Manual)\n• File Manager: hover buttons for shortcuts and a folder size icon\n• More reliable deletion on NTFS\n• Notifications and error messages now play a sound"
+    "az": "Yeniləmə v17!\n• Yamada artıq dəyişən oyun faylı məcburi deyil: yalnız ikon, fon, kupa və ya param.json olan yama da qəbul olunur\n• Böyük yamalarda \"yaddaş çatmır\" xətası düzəldildi: yama məlumatı artıq RAM-a yüklənmir, diskdən oxunur\n• Bir sıra xətalar düzəldildi",
+    "tr": "Güncelleme v17!\n• Yamada artık değişen bir oyun dosyası olması şart değil: sadece ikon, arka plan, kupa veya param.json içeren yama da kabul ediliyor\n• Büyük yamalarda \"bellek yetersiz\" hatası giderildi: yama verisi artık RAM'e yüklenmiyor, diskten okunuyor\n• Bir dizi hata düzeltildi",
+    "ru": "Обновление v17!\n• В патче больше не нужен изменённый файл игры: принимается и патч только с иконкой, фоном, трофеями или param.json\n• Исправлена ошибка нехватки памяти на больших патчах: данные патча больше не загружаются в RAM, а читаются с диска\n• Исправлен ряд ошибок",
+    "en": "Update v17!\n• A patch no longer needs a changed game file: a patch with only icons, backgrounds, trophies or param.json is now accepted\n• Fixed out-of-memory errors on large patches: patch data is now read from disk instead of being loaded into RAM\n• A number of bugs were fixed"
   },
-  "url": "https://github.com/abasow/onix-hub/releases/download/v16/onix-hub.elf",
-  "app_url": "https://github.com/abasow/onix-hub/releases/download/v16/PPSA01959.zip",
-  "sha256": "5e770c5db7a78e8fbc2611927b56dcfe91f82b65751693950410960153522381",
-  "size": 25.3
+  "url": "https://github.com/abasow/onix-hub/releases/download/v17/onix-hub.elf",
+  "app_url": "https://github.com/abasow/onix-hub/releases/download/v17/PPSA01959.zip",
+  "sha256": "f5f2ac4a3bab0ea8f4c3e77c2d6676aa42b3d905f3a93c71db5ab6230b2a899e",
+  "size": 12.1
 }
