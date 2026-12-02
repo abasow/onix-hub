@@ -1,14 +1,15 @@
+
 {
-  "version": 17,
-  "name": "v17",
+  "version": 18,
+  "name": "v18",
   "notes": {
-    "az": "Yeniləmə v17!\n• Yamada artıq dəyişən oyun faylı məcburi deyil: yalnız ikon, fon, kupa və ya param.json olan yama da qəbul olunur\n• Böyük yamalarda \"yaddaş çatmır\" xətası düzəldildi: yama məlumatı artıq RAM-a yüklənmir, diskdən oxunur\n• Bir sıra xətalar düzəldildi",
-    "tr": "Güncelleme v17!\n• Yamada artık değişen bir oyun dosyası olması şart değil: sadece ikon, arka plan, kupa veya param.json içeren yama da kabul ediliyor\n• Büyük yamalarda \"bellek yetersiz\" hatası giderildi: yama verisi artık RAM'e yüklenmiyor, diskten okunuyor\n• Bir dizi hata düzeltildi",
-    "ru": "Обновление v17!\n• В патче больше не нужен изменённый файл игры: принимается и патч только с иконкой, фоном, трофеями или param.json\n• Исправлена ошибка нехватки памяти на больших патчах: данные патча больше не загружаются в RAM, а читаются с диска\n• Исправлен ряд ошибок",
-    "en": "Update v17!\n• A patch no longer needs a changed game file: a patch with only icons, backgrounds, trophies or param.json is now accepted\n• Fixed out-of-memory errors on large patches: patch data is now read from disk instead of being loaded into RAM\n• A number of bugs were fixed"
+    "az": "Yeniləmə v18!\n\nSıxışdırma:\n• Sıxışdırma parametrlərinə yeni Oodle SDK seçimi əlavə edildi\n• Artıq rəsmi Oodle SDK ilə bayt-bayt eyni nəticə əldə edilir və proses daha sürətlidir\n\nDüzəlişlər:\n• PKG fayllarının M.2 SSD yaddaşından quraşdırılması problemi aradan qaldırıldı\n• Bir sıra xətalar düzəldildi",
+    "tr": "Güncelleme v18!\n\nSıkıştırma:\n• Sıkıştırma ayarlarına yeni Oodle SDK seçeneği eklendi\n• Artık resmi Oodle SDK ile bayt bayt aynı sonuç elde ediliyor ve işlem daha hızlı\n\nDüzeltmeler:\n• PKG dosyalarının M.2 SSD depolama alanından yüklenmesi sorunu giderildi\n• Bir dizi hata düzeltildi",
+    "ru": "Обновление v18!\n\nСжатие:\n• В настройки сжатия добавлена новая опция Oodle SDK\n• Теперь достигается побайтно идентичный результат официальному Oodle SDK при более высокой скорости\n\nИсправления:\n• Исправлена проблема с установкой PKG с накопителя M.2 SSD\n• Исправлен ряд ошибок",
+    "en": "Update v18!\n\nCompression:\n• Added a new Oodle SDK option to the compression settings\n• Now produces byte-for-byte identical results to the official Oodle SDK, with improved speed\n\nFixes:\n• Fixed an issue preventing PKG installation from M.2 SSD storage\n• A number of bugs were fixed"
   },
-  "url": "https://github.com/abasow/onix-hub/releases/download/v17/onix-hub.elf",
-  "app_url": "https://github.com/abasow/onix-hub/releases/download/v17/PPSA01959.zip",
-  "sha256": "f5f2ac4a3bab0ea8f4c3e77c2d6676aa42b3d905f3a93c71db5ab6230b2a899e",
-  "size": 12.1
+  "url": "https://github.com/abasow/onix-hub/releases/download/v18/onix-hub.elf",
+  "app_url": "https://github.com/abasow/onix-hub/releases/download/v18/PPSA01959.zip",
+  "sha256": "a7d726767f8e275ae1dc55cf60c3df6b89549b76b70594fe3b62cf9f2da77768",
+  "size": 12.2
 }
